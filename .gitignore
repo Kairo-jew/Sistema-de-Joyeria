@@ -1,0 +1,9 @@
+# Ignorar archivos de caché y compilación
+.cache/
+node_modules/
+build/
+dist/
+venv/
+__pycache__/
+*.pyc
+*.apk

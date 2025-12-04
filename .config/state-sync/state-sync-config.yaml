@@ -1,0 +1,5 @@
+browser-port: '9222'
+pull: true
+push: true
+s3-get-url: https://vida-private.s3.us-east-1.amazonaws.com/browser_data/310519663088904900/8hX6KsEtf8vVSRiE39u4nX.json?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZV3A2ECZOFHVT4UV%2F20251204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20251204T165219Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&x-id=GetObject&X-Amz-Signature=0cade7128a6c90fc194653081d74f26947f7ec0c123957a2990b02bddeb9011a
+s3-put-url: https://vida-private.s3.us-east-1.amazonaws.com/browser_data/310519663088904900/8hX6KsEtf8vVSRiE39u4nX.json?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZV3A2ECZOFHVT4UV%2F20251204%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20251204T165219Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&x-id=PutObject&X-Amz-Signature=96779ac4d54fae985f8547896ae9750c8b487646260af39d94e3f920852df083

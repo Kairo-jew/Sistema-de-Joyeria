@@ -1,0 +1,68 @@
+{"time":"2025-12-03T16:04:57.140358872-05:00","level":"INFO","msg":"Sentry initialized","dsn":"https://962d173a894d***","environment":"PROD","release":"6.2.10","sandbox_id":"i6qd3j5xv26w69p4onoo6"}
+{"time":"2025-12-03T16:04:57.141055158-05:00","level":"INFO","msg":"Sentry initialized successfully"}
+{"time":"2025-12-03T16:04:57.141080086-05:00","level":"INFO","msg":"State sync service starting","log_file":"/home/ubuntu/.logs/state-sync/state-sync.log"}
+{"time":"2025-12-03T16:04:57.141234512-05:00","level":"INFO","msg":"Starting state sync service"}
+{"time":"2025-12-03T16:04:57.141252889-05:00","level":"INFO","msg":"Pulling initial state from S3"}
+{"time":"2025-12-03T16:04:57.411387584-05:00","level":"INFO","msg":"Successfully pulled initial state","etag":"\"c3a643adb7a0b8cd26e4d05e72131dcd\"","cookie_domains":42,"localStorage_domains":17}
+{"time":"2025-12-03T16:04:57.411418872-05:00","level":"INFO","msg":"Connecting to browser","port":"9222"}
+{"time":"2025-12-03T16:04:57.4166803-05:00","level":"INFO","msg":"Found chrome://newtab/ to reuse","target_id":"622A30C49BD3262C18957220C7C84A9E"}
+{"time":"2025-12-03T16:04:57.416727354-05:00","level":"INFO","msg":"Reusing existing target for cookie sync","target_id":"622A30C49BD3262C18957220C7C84A9E"}
+{"time":"2025-12-03T16:04:57.416738482-05:00","level":"INFO","msg":"Successfully connected to browser"}
+{"time":"2025-12-03T16:04:57.41674224-05:00","level":"INFO","msg":"Syncing state to browser"}
+{"time":"2025-12-03T16:04:57.41674909-05:00","level":"INFO","msg":"Syncing cookies to browser","cookie_count":132}
+{"time":"2025-12-03T16:04:57.476373491-05:00","level":"INFO","msg":"Successfully synced cookies to browser"}
+{"time":"2025-12-03T16:04:57.476397081-05:00","level":"INFO","msg":"Successfully synced state to browser"}
+{"time":"2025-12-03T16:04:57.476401025-05:00","level":"INFO","msg":"Setting up state watchers"}
+{"time":"2025-12-03T16:04:57.476406756-05:00","level":"INFO","msg":"Starting CDP watcher"}
+{"time":"2025-12-03T16:04:57.48656525-05:00","level":"INFO","msg":"Created hidden monitoring target","target_id":"F95F3DDAB170C60730CCBA4C357A3013"}
+{"time":"2025-12-03T16:04:57.486606077-05:00","level":"INFO","msg":"Using hidden target for monitoring (should not be visible)"}
+{"time":"2025-12-03T16:04:57.486620473-05:00","level":"INFO","msg":"State watchers setup complete"}
+{"time":"2025-12-03T16:04:57.486626047-05:00","level":"INFO","msg":"Waiting for browser to stabilize after cookie sync","delay":5000000000}
+{"time":"2025-12-03T16:04:57.486673181-05:00","level":"INFO","msg":"Starting target monitoring"}
+{"time":"2025-12-03T16:04:57.510982517-05:00","level":"INFO","msg":"Handling target","target_id":"622A30C49BD3262C18957220C7C84A9E","url":"chrome://newtab/"}
+{"time":"2025-12-03T16:05:02.489549659-05:00","level":"INFO","msg":"Browser stabilization complete, cookie polling started with current state as baseline"}
+{"time":"2025-12-03T16:05:02.489587379-05:00","level":"INFO","msg":"Starting cookie polling","interval":1000000000}
+{"time":"2025-12-03T16:05:02.489718072-05:00","level":"INFO","msg":"Wrote sync ready marker","path":"/home/ubuntu/.config/state-sync/.sync-ready"}
+{"time":"2025-12-03T16:05:02.489727592-05:00","level":"INFO","msg":"State sync service started successfully"}
+{"time":"2025-12-03T16:05:02.489787995-05:00","level":"INFO","msg":"Started watching config file","path":"/home/ubuntu/.config/state-sync/state-sync-config.yaml"}
+{"time":"2025-12-04T11:52:19.928118704-05:00","level":"INFO","msg":"Config file changed, reloading","path":"/home/ubuntu/.config/state-sync/state-sync-config.yaml","operation":"CREATE"}
+{"time":"2025-12-04T11:53:13.748495803-05:00","level":"INFO","msg":"Handling target","target_id":"F95F3DDAB170C60730CCBA4C357A3013","url":"https://www.google.com/search?gs_ssp=eJzj4tLP1TcoqiwoyE1XYDRgdGDwYkvPLMkoTQIAWC4HFA&q=github&oq=git&gs_lcrp=EgZjaHJvbWUqEwgBEC4YgwEYxwEYsQMY0QMYgAQyDwgAEEUYORiDARixAxiABDITCAEQLhiDARjHARixAxjRAxiABDIKCAIQABixAxiABDINCAMQABiDARixAxiABDINCAQQABiDARixAxiABDIKCAUQABixAxiABDIHCAYQABiPAjIGCAcQBRhA0gEJMTE5OTRqMGoyqAIAsAIB&client=ubuntu&sourceid=chrome&ie=UTF-8"}
+{"time":"2025-12-04T11:53:13.940776956-05:00","level":"INFO","msg":"Handling target","target_id":"F95F3DDAB170C60730CCBA4C357A3013","url":"https://www.google.com/search?gs_ssp=eJzj4tLP1TcoqiwoyE1XYDRgdGDwYkvPLMkoTQIAWC4HFA&q=github&oq=git&gs_lcrp=EgZjaHJvbWUqEwgBEC4YgwEYxwEYsQMY0QMYgAQyDwgAEEUYORiDARixAxiABDITCAEQLhiDARjHARixAxjRAxiABDIKCAIQABixAxiABDINCAMQABiDARixAxiABDINCAQQABiDARixAxiABDIKCAUQABixAxiABDIHCAYQABiPAjIGCAcQBRhA0gEJMTE5OTRqMGoyqAIAsAIB&client=ubuntu&sourceid=chrome&ie=UTF-8&sei=ebwxaYTqJ6nj5NoP96D4SA"}
+{"time":"2025-12-04T11:53:13.982303502-05:00","level":"INFO","msg":"Handling target","target_id":"F95F3DDAB170C60730CCBA4C357A3013","url":"https://www.google.com/search?gs_ssp=eJzj4tLP1TcoqiwoyE1XYDRgdGDwYkvPLMkoTQIAWC4HFA&q=github&oq=git&gs_lcrp=EgZjaHJvbWUqEwgBEC4YgwEYxwEYsQMY0QMYgAQyDwgAEEUYORiDARixAxiABDITCAEQLhiDARjHARixAxjRAxiABDIKCAIQABixAxiABDINCAMQABiDARixAxiABDINCAQQABiDARixAxiABDIKCAUQABixAxiABDIHCAYQABiPAjIGCAcQBRhA0gEJMTE5OTRqMGoyqAIAsAIB&client=ubuntu&sourceid=chrome&ie=UTF-8&sei=ebwxaYTqJ6nj5NoP96D4SA"}
+{"time":"2025-12-04T11:53:14.357235516-05:00","level":"INFO","msg":"Detected cookie changes, notifying listeners","patch_count":8,"time_since_last":9223372036854775807}
+{"time":"2025-12-04T11:53:14.488444458-05:00","level":"INFO","msg":"ERROR: received DOM.documentUpdated when there's no top-level frame"}
+{"time":"2025-12-04T11:53:14.488551956-05:00","level":"INFO","msg":"ERROR: received DOM.documentUpdated when there's no top-level frame"}
+{"time":"2025-12-04T11:53:14.492829938-05:00","level":"INFO","msg":"ERROR: received DOM.documentUpdated when there's no top-level frame"}
+{"time":"2025-12-04T11:53:14.672618926-05:00","level":"INFO","msg":"Successfully pushed state to S3","etag":"\"2624d467e9854e4301dc137ffb6d777d\""}
+{"time":"2025-12-04T11:53:14.842310861-05:00","level":"INFO","msg":"Handling target","target_id":"F95F3DDAB170C60730CCBA4C357A3013","url":"https://www.google.com/search?gs_ssp=eJzj4tLP1TcoqiwoyE1XYDRgdGDwYkvPLMkoTQIAWC4HFA&q=github&oq=git&gs_lcrp=EgZjaHJvbWUqEwgBEC4YgwEYxwEYsQMY0QMYgAQyDwgAEEUYORiDARixAxiABDITCAEQLhiDARjHARixAxjRAxiABDIKCAIQABixAxiABDINCAMQABiDARixAxiABDINCAQQABiDARixAxiABDIKCAUQABixAxiABDIHCAYQABiPAjIGCAcQBRhA0gEJMTE5OTRqMGoyqAIAsAIB&client=ubuntu&sourceid=chrome&ie=UTF-8&sei=ebwxaYTqJ6nj5NoP96D4SA"}
+{"time":"2025-12-04T11:53:17.178392104-05:00","level":"INFO","msg":"Successfully pushed state to S3","etag":"\"ff512d2129bf76aca7b4ccbf1f2d7a70\""}
+{"time":"2025-12-04T11:53:17.358384245-05:00","level":"INFO","msg":"Detected cookie changes, notifying listeners","patch_count":7,"time_since_last":3001098123}
+{"time":"2025-12-04T11:53:17.662400019-05:00","level":"INFO","msg":"Successfully pushed state to S3","etag":"\"121f87f2d509a49d67818856de97dd7d\""}
+{"time":"2025-12-04T11:53:17.902729849-05:00","level":"INFO","msg":"Handling target","target_id":"F95F3DDAB170C60730CCBA4C357A3013","url":"https://github.com/login"}
+{"time":"2025-12-04T11:53:18.746808768-05:00","level":"INFO","msg":"Handling target","target_id":"F95F3DDAB170C60730CCBA4C357A3013","url":"https://github.com/login"}
+{"time":"2025-12-04T11:53:18.895669309-05:00","level":"INFO","msg":"ERROR: received DOM.documentUpdated when there's no top-level frame"}
+{"time":"2025-12-04T11:53:19.216444929-05:00","level":"INFO","msg":"Handling target","target_id":"F95F3DDAB170C60730CCBA4C357A3013","url":"https://github.com/login"}
+{"time":"2025-12-04T11:53:21.358756974-05:00","level":"INFO","msg":"Detected cookie changes, notifying listeners","patch_count":12,"time_since_last":4000321536}
+{"time":"2025-12-04T11:53:21.589141107-05:00","level":"INFO","msg":"Successfully pushed state to S3","etag":"\"0a405f3efa2186c9f0b974346bfe5cc7\""}
+{"time":"2025-12-04T11:53:59.860048378-05:00","level":"INFO","msg":"Handling target","target_id":"F95F3DDAB170C60730CCBA4C357A3013","url":"https://github.com/session"}
+{"time":"2025-12-04T11:54:00.359323629-05:00","level":"INFO","msg":"Detected cookie changes, notifying listeners","patch_count":4,"time_since_last":39000521073}
+{"time":"2025-12-04T11:54:00.630166815-05:00","level":"INFO","msg":"Successfully pushed state to S3","etag":"\"1f683c2bb94cd38dc018ea002791f267\""}
+{"time":"2025-12-04T11:54:01.055373895-05:00","level":"INFO","msg":"Handling target","target_id":"F95F3DDAB170C60730CCBA4C357A3013","url":"https://github.com/session"}
+{"time":"2025-12-04T11:54:01.418484386-05:00","level":"INFO","msg":"Handling target","target_id":"F95F3DDAB170C60730CCBA4C357A3013","url":"https://github.com/session"}
+{"time":"2025-12-04T11:54:03.360206991-05:00","level":"INFO","msg":"Detected cookie changes, notifying listeners","patch_count":4,"time_since_last":3000815277}
+{"time":"2025-12-04T11:54:03.682286089-05:00","level":"INFO","msg":"Successfully pushed state to S3","etag":"\"79dcc9a110904184ccb48ba4696d56e0\""}
+{"time":"2025-12-04T11:54:27.60056714-05:00","level":"INFO","msg":"Handling target","target_id":"F95F3DDAB170C60730CCBA4C357A3013","url":"https://github.com/sessions/verified-device"}
+{"time":"2025-12-04T11:54:28.358891887-05:00","level":"INFO","msg":"Detected cookie changes, notifying listeners","patch_count":4,"time_since_last":24998634851}
+{"time":"2025-12-04T11:54:28.487331799-05:00","level":"INFO","msg":"Handling target","target_id":"F95F3DDAB170C60730CCBA4C357A3013","url":"https://github.com/sessions/verified-device"}
+{"time":"2025-12-04T11:54:28.647433358-05:00","level":"INFO","msg":"Successfully pushed state to S3","etag":"\"0d74639610a458363e5b6ec6af6b9878\""}
+{"time":"2025-12-04T11:54:28.890816071-05:00","level":"INFO","msg":"Handling target","target_id":"F95F3DDAB170C60730CCBA4C357A3013","url":"https://github.com/sessions/verified-device"}
+{"time":"2025-12-04T11:54:53.208862052-05:00","level":"INFO","msg":"Handling target","target_id":"F95F3DDAB170C60730CCBA4C357A3013","url":"https://github.com/"}
+{"time":"2025-12-04T11:54:53.359265184-05:00","level":"INFO","msg":"Detected cookie changes, notifying listeners","patch_count":16,"time_since_last":25000325981}
+{"time":"2025-12-04T11:54:53.613864498-05:00","level":"INFO","msg":"Successfully pushed state to S3","etag":"\"2abef259536313837099085105fcc19c\""}
+{"time":"2025-12-04T11:54:55.440637064-05:00","level":"INFO","msg":"Handling target","target_id":"F95F3DDAB170C60730CCBA4C357A3013","url":"https://github.com/"}
+{"time":"2025-12-04T11:54:56.273597428-05:00","level":"INFO","msg":"Handling target","target_id":"F95F3DDAB170C60730CCBA4C357A3013","url":"https://github.com/"}
+{"time":"2025-12-04T11:54:56.363986804-05:00","level":"INFO","msg":"Detected cookie changes, notifying listeners","patch_count":4,"time_since_last":3004677874}
+{"time":"2025-12-04T11:54:56.658886708-05:00","level":"INFO","msg":"Successfully pushed state to S3","etag":"\"be4f6f93fbb213a5c16e74a79b8520ac\""}
+{"time":"2025-12-04T11:55:00.358772668-05:00","level":"INFO","msg":"Detected cookie changes, notifying listeners","patch_count":4,"time_since_last":3994732711}
+{"time":"2025-12-04T11:55:00.635282362-05:00","level":"INFO","msg":"Successfully pushed state to S3","etag":"\"31a6b6468484a3bb29b355c1e3278429\""}
+{"time":"2025-12-04T11:55:02.288246404-05:00","level":"INFO","msg":"Successfully pushed state to S3","etag":"\"29d7ba334d39ae36b7fb8d80a345029a\""}

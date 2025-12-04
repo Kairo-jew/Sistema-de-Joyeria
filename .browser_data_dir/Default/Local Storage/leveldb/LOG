@@ -1,0 +1,5 @@
+2025/11/29-03:28:29.716 4 Creating DB /home/ubuntu/.browser_data_dir/Default/Local Storage/leveldb since it was missing.
+2025/11/29-03:28:29.723 4 Reusing MANIFEST /home/ubuntu/.browser_data_dir/Default/Local Storage/leveldb/MANIFEST-000001
+2025/12/04-16:55:05.161 4 Level-0 table #5: started
+2025/12/04-16:55:05.163 4 Level-0 table #5: 86142 bytes OK
+2025/12/04-16:55:05.164 4 Delete type=0 #3
